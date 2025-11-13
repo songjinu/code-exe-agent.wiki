@@ -1,3 +1,4 @@
+```mermaid
 flowchart LR
 
     %% ===== 노드 그룹 =====
